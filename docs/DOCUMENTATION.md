@@ -122,3 +122,4 @@ WordPress brings the original PNG and JPEG files back, so convert them again aft
 | 09/28/2026 | Initial Implementation | EPPE |
 | 11/10/2026 | Added file headers and docs | EPPE |
 | 11/10/2026 | Converted images to WebP | EPPE |
+| 12/04/2026 | Removed phone and address | EPPE |
