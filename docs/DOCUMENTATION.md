@@ -23,17 +23,13 @@ These are third-party WordPress files under their own GPL licences and are not e
 ## Pages
 
 Every page below opens with a documentation header: program name, description, author and a
-history table. 72 pages.
+history table. 67 pages.
 
 | File | Page title |
 |---|---|
-| `author/ecommerce/index.html` | ecommerce |
-| `author/myselfvsme7/index.html` | Redirecting... |
 | `cart/index.html` | Cart |
-| `category/uncategorized/index.html` | Uncategorized |
 | `checkout/index.html` | Redirecting... |
 | `custom-thank-you-page/index.html` | Custom Thank you page |
-| `hello-world/index.html` | Hello world! |
 | `index.html` | OneStopShop |
 | `my-account/index.html` | My account |
 | `order-tracking/index.html` | Order Tracking |
@@ -94,7 +90,6 @@ history table. 72 pages.
 | `product/women-earrings/index.html` | Women Earrings |
 | `product/yellow-shirt-for-men/index.html` | Yellow Shirt for men |
 | `refund-and-returns-policy/index.html` | Refund and Returns Policy |
-| `sample-page/index.html` | Sample Page |
 | `shop/index.html` | Shop |
 | `shop/page/2/index.html` | Shop |
 | `shop/page/3/index.html` | Shop |
@@ -123,3 +118,4 @@ WordPress brings the original PNG and JPEG files back, so convert them again aft
 | 11/10/2026 | Added file headers and docs | EPPE |
 | 11/10/2026 | Converted images to WebP | EPPE |
 | 12/04/2026 | Removed phone and address | EPPE |
+| 12/08/2026 | Practice content clean-up | EPPE |

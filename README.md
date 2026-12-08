@@ -22,13 +22,13 @@
 - Brand and product names are sample data, and nothing is for sale.
 - Cart, checkout and accounts need a WordPress server, so they do not run in this static copy.
 
-Lighthouse results for the live demo with mobile settings:
+Lighthouse results for the cleaned static export with mobile settings:
 
 | Performance | Accessibility | Best practices | Largest contentful paint |
 |---|---|---|---|
-| 72 | 83 | 96 | 2.7 s |
+| 59 | 83 | 96 | 11.7 s |
 
-Lighthouse 12.8.2, mobile settings with simulated throttling, median of three runs from a laptop on 10 November 2026. The performance score varied from 69 to 84 between runs. The home page transfers about 1 MB because the uploaded images are WebP. The SEO score is left out because these demo pages carry a `noindex` tag.
+Lighthouse 13.6.0, mobile settings with simulated throttling, median of three local runs on the cleaned export on 8 December 2026 (all three runs scored 59). The home page transfers about 2.2 MB. The SEO score is left out because these demo pages carry a `noindex` tag.
 
 ## Contents
 - [What this shows](#what-this-shows)
